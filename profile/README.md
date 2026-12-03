@@ -1,8 +1,5 @@
 <p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/sulengenharia/.github/main/profile/banner-escuro.svg">
-    <img alt="Sul Engenharia e Sistemas: engenharia de supervisão e controle para o setor elétrico" src="https://raw.githubusercontent.com/sulengenharia/.github/main/profile/banner-claro.svg">
-  </picture>
+  <img alt="Sul Engenharia e Sistemas: engenharia de supervisão e controle para o setor elétrico" src="https://raw.githubusercontent.com/sulengenharia/.github/main/profile/banner.png">
 </p>
 
 ## Engenharia de supervisão e controle para o setor elétrico
